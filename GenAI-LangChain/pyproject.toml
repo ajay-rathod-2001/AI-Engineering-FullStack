@@ -1,0 +1,15 @@
+[project]
+name = "genai-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "groq>=1.7.0",
+    "langchain-core>=1.8.5",
+    "langchain-experimental>=0.4.2",
+    "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+]
