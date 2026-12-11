@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal LevelUp Academy</title>
+    <meta
+      name="description"
+      content="Royal LevelUp Academy — a simple, modern learning site. We design and build fast websites with HTML, CSS, and JavaScript."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Primary">
+        <a class="logo" href="#top">Royal LevelUp<span> Academy</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Menu</span>
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#daily">Daily files</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="nav-cta">Start a project</a></li>
+        </ul>
+      </nav>
+    </header>
+        <main>
+            <section class="hero">
+        <h1 class="hero-title">
+          <span class="title-line title-black">Royal</span>
+          <span class="title-line title-brown">LevelUp</span>
+          <span class="title-line title-green">Academy</span>
+        </h1>
+        <p class="lede">
+          Master web development with HTML, CSS, and JavaScript. 
+          Build real projects and level up your coding skills.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daily">Start learning</a>
+          <a class="btn btn-ghost" href="#skills">View skills</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/ajayr" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/ajayr" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://wa.me/1234567890" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+          <a href="https://instagram.com/ajayr" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://facebook.com/ajayr" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://twitter.com/ajayr" target="_blank" rel="noopener" aria-label="Twitter/X" class="social-icon">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <ul class="stats" aria-label="Highlights">
+          <li><strong>12+</strong> sites shipped</li>
+          <li><strong>&lt;1s</strong> first paint goal</li>
+          <li><strong>100%</strong> responsive</li>
+        </ul>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Everything a small site needs</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="card-icon">01</span>
+            <h3>Landing pages</h3>
+            <p>A clear first impression with a hero, services, and a contact form that actually works.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">02</span>
+            <h3>Responsive layouts</h3>
+            <p>Flex and grid layouts that stay readable on phones, tablets, and wide desktop screens.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon">03</span>
+            <h3>Interactive UI</h3>
+            <p>Navigation, filters, and form validation with vanilla JavaScript — no heavy framework required.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="daily">
+        <div class="section-head reveal">
+          <p class="eyebrow">Daily workspace</p>
+          <h2>Add daily my files and folders</h2>
+          <p class="lede">Drop notes into today’s folder. Move the arrow — a classic cursor follows it.</p>
+        </div>
+        <form class="daily-form reveal" id="daily-form">
+          <div class="field field-wide">
+            <label for="file-name">Name or full PC path</label>
+            <input
+              id="file-name"
+              name="fileName"
+              type="text"
+              placeholder="C:\Users\ajayr\OneDrive\Docs\notes.md"
+            />
+          </div>
+          <div class="field">
+            <label for="file-kind">Type</label>
+            <select id="file-kind" name="fileKind">
+              <option value="file">File</option>
+              <option value="folder">Folder</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">Add path</button>
+        </form>
+        <div class="picker-row reveal">
+          <input id="pc-files" class="hidden-input" type="file" multiple />
+          <input id="pc-folder" class="hidden-input" type="file" webkitdirectory directory multiple />
+          <button class="btn btn-ghost" type="button" id="pick-files">Choose files from PC</button>
+          <button class="btn btn-ghost" type="button" id="pick-folder">Choose folder from PC / VS</button>
+          <p class="picker-hint">
+            Opens the Windows file dialog. You can also drag files from File Explorer or VS Code into the box below.
+          </p>
+        </div>
+        <div class="drop-zone reveal" id="drop-zone">
+          Drop files or folders here from your PC or VS Code
+        </div>
+        <div class="explorer" id="explorer">
+          <article class="file-card tilt reveal" data-kind="folder">
+            <span class="file-icon folder-icon">📁</span>
+            <div>
+              <h3>2026-08-21</h3>
+              <p>Today’s practice folder</p>
+            </div>
+          </article>
+          <article class="file-card tilt reveal" data-kind="file">
+            <span class="file-icon">📄</span>
+            <div>
+              <h3>index.html</h3>
+              <p>Landing page markup</p>
+            </div>
+          </article>
+          <article class="file-card tilt reveal" data-kind="file">
+            <span class="file-icon">🎨</span>
+            <div>
+              <h3>styles.css</h3>
+              <p>Layout, color, and motion</p>
+            </div>
+          </article>
+          <article class="file-card tilt reveal" data-kind="file">
+            <span class="file-icon">⚡</span>
+            <div>
+              <h3>main.js</h3>
+              <p>Cursor, filters, and form</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+            <section class="section" id="skills">
+        <div class="section-head reveal">
+          <p class="eyebrow">Progress</p>
+          <h2>Skills complete in percentage</h2>
+        </div>
+        <form class="skill-form reveal" id="skill-form">
+          <div class="field">
+            <label for="skill-name">Skill Name</label>
+            <input id="skill-name" name="skillName" type="text" placeholder="Enter skill name (e.g., React, Python)" />
+          </div>
+          <div class="field">
+            <label for="skill-percent">Percentage</label>
+            <input id="skill-percent" name="skillPercent" type="number" min="0" max="100" placeholder="85" />
+          </div>
+          <button class="btn btn-primary" type="submit">Add Skill</button>
+        </form>
+        <div class="skills" id="skills-list">
+          <article class="skill tilt reveal">
+            <div class="skill-top">
+              <h3>HTML</h3>
+              <span class="skill-value" data-target="95">0%</span>
+            </div>
+            <div class="bar"><span data-width="95"></span></div>
+          </article>
+          <article class="skill tilt reveal">
+            <div class="skill-top">
+              <h3>CSS</h3>
+              <span class="skill-value" data-target="88">0%</span>
+            </div>
+            <div class="bar"><span data-width="88"></span></div>
+          </article>
+          <article class="skill tilt reveal">
+            <div class="skill-top">
+              <h3>JavaScript</h3>
+              <span class="skill-value" data-target="80">0%</span>
+            </div>
+            <div class="bar"><span data-width="80"></span></div>
+          </article>
+          <article class="skill tilt reveal">
+            <div class="skill-top">
+              <h3>Responsive design</h3>
+              <span class="skill-value" data-target="90">0%</span>
+            </div>
+            <div class="bar"><span data-width="90"></span></div>
+          </article>
+          <article class="skill tilt reveal">
+            <div class="skill-top">
+              <h3>Git</h3>
+              <span class="skill-value" data-target="70">0%</span>
+            </div>
+            <div class="bar"><span data-width="70"></span></div>
+          </article>
+          <article class="skill tilt reveal">
+            <div class="skill-top">
+              <h3>Accessibility</h3>
+              <span class="skill-value" data-target="65">0%</span>
+            </div>
+            <div class="bar"><span data-width="65"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects that stay simple</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Project filters">
+          <button class="chip is-active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="site" type="button">Sites</button>
+          <button class="chip" data-filter="ui" type="button">UI</button>
+          <button class="chip" data-filter="tool" type="button">Tools</button>
+        </div>
+        <div class="projects">
+          <article class="project" data-category="site">
+            <div class="project-visual v1"></div>
+            <h3>Harbor Cafe</h3>
+            <p>One-page menu and hours site for a neighborhood coffee shop.</p>
+          </article>
+          <article class="project" data-category="ui">
+            <div class="project-visual v2"></div>
+            <h3>Pulse Dashboard</h3>
+            <p>Clean analytics cards and a filterable activity list.</p>
+          </article>
+          <article class="project" data-category="tool">
+            <div class="project-visual v3"></div>
+            <h3>NoteFold</h3>
+            <p>Browser-only notes app saved in local storage.</p>
+          </article>
+          <article class="project" data-category="site">
+            <div class="project-visual v4"></div>
+            <h3>Northline Studio</h3>
+            <p>Portfolio grid with case-study layout and contact form.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Built the old-fashioned way — on purpose.</h2>
+          <p>
+            Royal LevelUp Academy is a practice site for learning web development. Every section
+            is plain HTML, styled with CSS custom properties, and wired with a
+            small amount of JavaScript.
+          </p>
+          <ul class="stack">
+            <li>HTML5 semantic structure</li>
+            <li>Modern CSS (flex, grid, variables)</li>
+            <li>Vanilla JavaScript</li>
+          </ul>
+        </div>
+        <blockquote>
+          “A website does not need a framework to feel finished. It needs
+          hierarchy, space, and a reason to exist.”
+        </blockquote>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2>Tell us what you want to build</h2>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field field-full">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-content">
+        <p>© <span id="year"></span> Royal LevelUp Academy. Master web development skills.</p>
+        <div class="footer-social">
+          <a href="https://github.com/ajayr" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://linkedin.com/in/ajayr" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://wa.me/1234567890" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+          <a href="https://instagram.com/ajayr" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+      <a href="#top">Back to top</a>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
