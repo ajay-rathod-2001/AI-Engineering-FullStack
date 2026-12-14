@@ -9,4 +9,5 @@ dependencies = []
 [tool.uv.workspace]
 members = [
     "Agentic AI- LangGraph",
+    "Agentic AI- LangGraph/Theory of LangGraph",
 ]
