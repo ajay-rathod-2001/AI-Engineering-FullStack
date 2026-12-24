@@ -13,4 +13,5 @@ dependencies = [
 members = [
     "Agentic AI- LangGraph",
     "Agentic AI- LangGraph/Theory of LangGraph",
+    "Ollama",
 ]
