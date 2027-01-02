@@ -6,6 +6,7 @@ requires-python = ">=3.14"
 members = [
     "agentic-ai-langgraph",
     "ai-engineering-fullstack",
+    "ollama",
     "theory-of-langgraph",
 ]
 
@@ -687,6 +688,11 @@ sdist = { url = "https://files.pythonhosted.org/packages/32/2c/70e3b6bb2189cfd26
 wheels = [
     { url = "https://files.pythonhosted.org/packages/09/ed/559d2915dce85794bc0c36064043da170da50cd98746dcbddd85d5932017/nest_asyncio2-1.7.4-py3-none-any.whl", hash = "sha256:86e77b52c3d1496b294af3c944b44213b9b82a12a5ee590c0acc4ca4692ef6c7", size = 8543, upload-time = "2026-10-07T22:31:49.245Z" },
 ]
+
+[[package]]
+name = "ollama"
+version = "0.1.0"
+source = { virtual = "Ollama" }
 
 [[package]]
 name = "ormsgpack"
